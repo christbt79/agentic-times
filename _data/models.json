@@ -84,13 +84,6 @@
     "url": "https://huggingface.co/ibm-granite/granite-4.2-3b"
   },
   {
-    "name": "granite-4.2-8b",
-    "org": "IBM",
-    "desc": "8B",
-    "date": "07.08.2026",
-    "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
-  },
-  {
     "name": "GLM-5.2",
     "org": "Zhipu",
     "desc": "Open language model",
@@ -110,5 +103,12 @@
     "desc": "Open language model",
     "date": "19.01.2026",
     "url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
+  },
+  {
+    "name": "OptiMind-SFT",
+    "org": "Microsoft",
+    "desc": "20B",
+    "date": "10.12.2025",
+    "url": "https://huggingface.co/microsoft/OptiMind-SFT"
   }
 ]
