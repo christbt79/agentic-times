@@ -7,6 +7,27 @@
     "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
   },
   {
+    "name": "olmicro-2.7b-base",
+    "org": "AllenAI",
+    "desc": "2.7B",
+    "date": "15.11.2026",
+    "url": "https://huggingface.co/allenai/olmicro-2.7b-base"
+  },
+  {
+    "name": "olmicro-275m-base",
+    "org": "AllenAI",
+    "desc": "100B",
+    "date": "15.11.2026",
+    "url": "https://huggingface.co/allenai/olmicro-275m-base"
+  },
+  {
+    "name": "olmicro-1.4b-base",
+    "org": "AllenAI",
+    "desc": "1.4B",
+    "date": "15.11.2026",
+    "url": "https://huggingface.co/allenai/olmicro-1.4b-base"
+  },
+  {
     "name": "Kimi-K3.1-Pro",
     "org": "Moonshot",
     "desc": "multimodal",
@@ -28,18 +49,18 @@
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
   },
   {
-    "name": "ALoDLM-8B",
-    "org": "Amazon",
-    "desc": "8B",
-    "date": "02.10.2026",
-    "url": "https://huggingface.co/amazon/ALoDLM-8B"
-  },
-  {
     "name": "ALoDLM-1.7B",
     "org": "Amazon",
     "desc": "1.7B",
     "date": "02.10.2026",
     "url": "https://huggingface.co/amazon/ALoDLM-1.7B"
+  },
+  {
+    "name": "UserLM-2.0",
+    "org": "Microsoft",
+    "desc": "8B",
+    "date": "01.10.2026",
+    "url": "https://huggingface.co/microsoft/UserLM-2.0"
   },
   {
     "name": "Nemotron-Labs-Image-30B-A3B",
@@ -77,13 +98,6 @@
     "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
   },
   {
-    "name": "granite-4.2-3b",
-    "org": "IBM",
-    "desc": "3B",
-    "date": "07.08.2026",
-    "url": "https://huggingface.co/ibm-granite/granite-4.2-3b"
-  },
-  {
     "name": "GLM-5.2",
     "org": "Zhipu",
     "desc": "Open language model",
@@ -91,24 +105,10 @@
     "url": "https://huggingface.co/zai-org/GLM-5.2"
   },
   {
-    "name": "DeepSeek-V4-Pro",
-    "org": "DeepSeek",
-    "desc": "Open language model",
-    "date": "22.04.2026",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
-  },
-  {
-    "name": "GLM-4.7-Flash",
-    "org": "Zhipu",
-    "desc": "Open language model",
-    "date": "19.01.2026",
-    "url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
-  },
-  {
-    "name": "OptiMind-SFT",
-    "org": "Microsoft",
-    "desc": "20B",
-    "date": "10.12.2025",
-    "url": "https://huggingface.co/microsoft/OptiMind-SFT"
+    "name": "North-Mini-Code-1.0",
+    "org": "Cohere",
+    "desc": "coding",
+    "date": "05.06.2026",
+    "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0"
   }
 ]

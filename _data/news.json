@@ -1,110 +1,110 @@
 [
   {
-    "text": "Why giving AI agents more data can actually make them less reliable",
+    "text": "AI agents want to cut out the middleman, but they still need one",
+    "source": "Fast Company",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUI5WFlQXzdSZllrTmVOWWJYM3RFUUtJX0NPYlI5U09HZEROX1dWeVZoeS1tX2I4aVJGRE9vbExMM2Jzam1LWldrTEtIQ3lLZF9faVd0QTVibmpWM3Rwc1RZMExRd1lSTERNMU82NF9veVM4UFY5NnY0cXVXOTFubGJzeVh5OGlwN043NU1iX2xoMnZJOGtv?oc=5",
+    "date": "30.11.2026"
+  },
+  {
+    "text": "Anthropic announces six-week delay for latest frontier model to address security",
+    "source": "CyberScoop",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV1YzYXVsbkFXd2FvQ0JPSDNZVmpfWjJOLUt4Y1VXdlZUX241ZkhVZ1NPaVRTbVU2WEp0cU9RT05yUGRTdjNiVmFHT0VLRGZ0TVNCUXczcWFtSlR1d3lpWEtEZEpZUTZJTk1yZU1sck9QVGRLbldVTU1xYmp4SVVyM1hn?oc=5",
+    "date": "30.11.2026"
+  },
+  {
+    "text": "Anthropic Postpones New AI Model to Make Safety Enhancements",
+    "source": "PYMNTS.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDJBTDgyYldqSk95U0ppcUYwQTRGUFVLY2ROY0EtSG1tOGdDYWVNdF8yNVFJLXRUTGotdnJtaVJ4bEc2Q1BrVEVfT2E2VVhZcFZKMHE0TUQ2M3RkTVRQZktVUW5jUm44S3habTRBU2x4Y2lSRmdtSWxudjlyRVNKTF9UcjlQanNUaVMzZHBvWUZGUVUwR3hFd1NwZkFmSXg1N19SS1pydjYzNFgzbjVWcmJzUHFza1ZvdWc?oc=5",
+    "date": "30.11.2026"
+  },
+  {
+    "text": "Anthropic delays AI model release to focus on safer technology",
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVBXR1lVNWwxLVBxYWd1RzJVdVotanlncHA3SXVtZlh6akdGWmhCZkxTaTVFS0ZSR1NES0YtekN6ZlJyU3VVMWFmVXhlT2g3aGpzQ1VBQkM2TlZCdmZHVzVsaVh2SV8xenBWdGdjRUlPLWhKMFVBUFNRWV9GcGpTUWo3U0ZyaUVOeXpfRE85Nk9wUUp2YkFqSXBQWE1DeUZSR0hMemdHbXZpRHPSAbABQVVfeXFMTXNlRE9oanJPX0lTRU8wbzJxTkQ1cjhYb3VvZGtMUGdudGhySmhKUURPbmI0X2o4X3g4dS15RlpweWtDYU1mbDMxWUpKV1VXVU9FWW00YllySEZrMTltQk1RZFFWM2NZaTBENl9QSGozSHlQUkttWjdDMkJ6YU03SFByeUNtdkdrM2ZyYmZLYXRzREtYX3FWMThXT25CUXJiVGhOLUdNeTNQYlljdkhwMFg?oc=5",
+    "date": "30.11.2026"
+  },
+  {
+    "text": "AWS Announces Big C Extends Agentic AI To Physical Stores In Thailand",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMG5YYk9QYXFxcWNrWklwUDhXQUUxejNibDZ5SVBCejJ2RGJ1MFl4TE53QVhMYmpDOWdiV19SRi1QcXIwbzVKLWloVDV6MzdXMUxha05kcjJUTVJiZzJUeU1PMXNlYWJzQ1hmc092cVVqb3d5LWcybGVqVUNrcE5URVhRQmhCaXQxdW4zTnFOdlRCb1oxMmZROUViaE8zLW9FTVlUcEZyaUtlcks2d2Y3cmRuR1JrZFBKaXhvU2M5VTlpekRkVEZaa2NiNkU2Vml6WUpaVkln?oc=5",
+    "date": "30.11.2026"
+  },
+  {
+    "text": "The AI Agent Oversight Problem Most Organizations Aren't Ready For",
+    "source": "Forbes",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbkZGOTFCTHFsM003WllNZ3E3eWJVOW84eVBFVlpYeDVUUmtiaUFtdzFZS2dxdUtVRTl6UEJ6UV94bXo4eHRPWWZSQlA5bzJVcHhNN250ZmhpRnNqZTNjOS1aSklXaFFpY1hlbTRWX0lhLUtIdGZSTHhQMzdtck5fYmVzeU5ORnNnX0Y3Ni1qbWR4R3RIOUR4S2ZIQkpRekZuYjVEMExuQ0U4cUxQSm9LVzIwUGU1WTZVWTBN?oc=5",
+    "date": "30.11.2026"
+  },
+  {
+    "text": "The bill for agentic AI: Why agent-ready schemas are a cost strategy",
     "source": "The New Stack",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14YThzc3VOT1NTRzNLbjBGUWpTYlFsNkZvMkpXMi0tQXk1YnUteGl2TmxVcWQtbmxzTVBjZWttVlZYRG9Va2NJNnVab0xlWGZTT0NiZmxSYXZhTTRIc2c?oc=5",
-    "date": "29.11.2026"
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHaUl3aE9hcUZTSmpoMmo2QjRzMHFUaU5LTHRzaV9uYURyQUpzYjFPTGxTSmpBSmtFeDNobnNPUklDdi1YcXFIcWhWQ2t1S3Y2bGwzSjQwbGlmaFdJZm5mVFAtR2k5ZmhD?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "RADPAIR and Fujifilm Announce Prime Partnership to Bring Agentic AI Reporting to Synapse PACS",
-    "source": "StreetInsider",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYzBuSThyN1BEX3Vmd3Z2aWc5dFdtVnY0ZFBCTnZFNFR2M2FvNFkwQU1LMFhRQ1hlNHlhclNwaS1vRC02TmRUYWVsVlBiMkRla2RYNGl5YkpwcTRTNV9QWF9SZktGUFd1aU1KbEprMFRfWVk0TXBKZE4tRDFMbjBYbjhpakp4UkhELTNiX1FYRE1tX053U2xBNnl4VkVhQUkxNG96ak5KMHpWUFZxanQzM3dlODBMWC04NVJSRVYwOHBLaWwyVGFzVEFndEhzbE0zMWlQMWw2VkZ3VjM2bkF0RUJR?oc=5",
-    "date": "29.11.2026"
+    "text": "Anthropic Delays AI Model Training Amid Sabotage Claims",
+    "source": "Gizmodo",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlNoYkZHaVItYWtLMGNqQTJaRFhobktUX3VYMGY0OGtqSW12aEZwbnNIWDd6ZEpKTWt6eDhwTEM2b1oyN0d5WnJPUUxCVWdKdVVnVnYwX1RYeklzZWN3OExQLU1WQUlIci1Ka1VFTDBpWDFWajZwMUdwelh0MTlQaTVRa3JydXhUN1h6NE5fUjY1VzMtUUlXcUNDdXRVZmd4Tnc?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "Sarvam’s trillion-parameter AI model to cost up to $200 mn",
-    "source": "The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb3JoeEV2bXJfMGdJekdpV1VXdU5QUEJNUkhmS0laWW1waEEtdlBZNTVPeUNZaVZtRkdTVHJKRnZTdDVwaHplaXVhNXdlRE05UktGVFVLSDBnV25zbVV2c2pTa2t1QmQ1cXU1bEdWS09SVFBtajNPRnJnelFDeE01MFJFLTJqdnJGMkdnSkF1Z1ljemtQc0U1T1diTE94emUyd2NxOFBNSWRobXJJSi0zd1BBSThkVlgyVnFtLVNZZFNzbW5zeFJXemdkcU9URldWeFZlNnZ0M3VSd9IB3wFBVV95cUxQQ2Q2OFNENEVQSmg2UDJrZTZlSW5tamZqZXQ1UFJMMFc3WEFxNGFUX2gzcG1QS1RsdWczU3J3N240b21tUm1WYXJDSnNwVGtsdG5tN2tkR3picnJ1VUpSNzN6MHlGUjVVUG9VVUstNnhQLVVZOHplTjVQZEd0X3pVRHdSa01TUFpDOHRqdjRCYkROQUdZQ1BzMzVBbFZsaG1hUnMxQXdsOWRsWmNNLTJjdlAwVWk5b1JqWHpTeWlIc3pfemFyaVkwbE5UOC1pTy1RLWxvUUZXekpMWTVXXzNr?oc=5",
-    "date": "29.11.2026"
+    "text": "Holiday shopping puts AI agent accountability to the test",
+    "source": "TechTarget",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRnhXbTNpa0VIMUNWNkJuSlRQQnNjdE5mQ1lsU1YwTkFZNm4xb3ljVXl0U2dZRlFvaGQ0T2VxckRrcGtzS2N2T0oya0dyMThhbHNyQm9LOS1jT2p5SU1XSUZyUmFzUzdjZUs2eG83VUhaV251MnVKcDZiREhWS3h4eEFOQVR5WXFjclFkY215TXl2LWxmbVJfcjQyZFItZw?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "Bring Local, Agentic AI Anywhere With the HP OmniBook Ultra 16",
-    "source": "Tom's Guide",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUGtaU2hMaGFGWFVEWXVLVWUxbXdKeExjeEhWR3NrYTJmbzJKcUdaOFo0SHpVc2d3NE1HT3JvdFR2ekdZQUFpeTBnWjA0bllETEhXeGhybk5JZ3p6QTE5MG1TUTRaUEstdkFqUEZleUE0NEVoMGdUc3JIdTRjb0hnS21YSVROLThWXy13Qnk0ek1jaHlh?oc=5",
-    "date": "29.11.2026"
+    "text": "Meshy’s AI agent turns a sentence into a 3D-printable toy with moving parts",
+    "source": "The Next Web",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkFJeW96d1lmUzJFWExRZ0hFUTk4d2ZESWdLcGZnMGQtdGkwbzZWSmJCaW9mUjRRLWRtd1I2S2Ria0pUc3lJeDFWUUxLYi00dDZJQmpJMDBRTTNUZHpNMDNHQWdPNjVKd19ma1dseFBmb29yVEhuWXdwWE5rdy1UQ0F3?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "AI Agents Can Move Money Now. Nobody Has Settled Who Covers the Losses",
-    "source": "BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mYktoeE5lc3Z4dzhXa2taNEt4RmhKelhvVF9Gc01NY25ER18tallNSGloNEpFMWRLSEF1OWh6a0ZNOWVUbGg2U1lXYXVuVVFvY1ItbnAxWUFfZlQxa3pxSjRVWDJUSXRNZEJTamZzSkZYWUc1dUE?oc=5",
-    "date": "29.11.2026"
+    "text": "Anthropic delays next AI model by at least 6 weeks to tighten safety |…",
+    "source": "Daily Sabah",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlZGMEQ2TTBEYkt1LXBSR1Y1eEJEVkRSNkdFOGhpYUU0dnJ2dUhVU0M5OHFEWnhGeXl3U0wzYzhTWXAtSDVLVld0YVM3djdzbnU5QnB0TmdIOWNnTGtYdnBDd0FwT24yZ3hUcUp4ZVhKVUpNYVJTU3lIQklxaDdxX2N6OFludTMwVU9teXF4NXNoM05aMjRrNmltLUVMTGppUURqNzBRRTFjVHU5bWfSAbMBQVVfeXFMUEdFRld6QnNSRFZfTUFYYWl3VGRwdzFkQTFRT2x5d1JQQVhNQzJwLVl1eXE1c3VDUklpYWx4OGNnWjQ2anZDMVo4X2pUZ1hhX1BONlNhVDlrcnVYMEJPMHRjZzd1dlcwNUpzVU5XMWFGUGpzMDluZVkwRkVkTXBsWXlpNUE3WFFlR2tkTlltQzBWMGF4d2hjUG9NN1JoSzhjaXpQdE5xZXVRMEJ4dWxCRXo0VEU?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "AI agents give every hacker nation-state capabilities and leave companies choosing between break or…",
-    "source": "Dealroom",
-    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYm01Y0tVYURHWG9NY1A0bnFsNEMtQVoxV01hcHhrV0pFd2o0N1dKWHBFVF8ycmVMTHRxY2dtUWhmY251ZnlCMjZKSW9DT2VlbTRlbXhNcU5RaGc3aWVKS1BQSjRTQlh1WVd1Z0FyVmlOQWxWOGdTUWxZVkdVcldWNFdaN2tRVjg4WGd6bmZfejJ6dVVtSndyaDlUS3Vld2Q4OXRYNEpqRG9lUnNHVlhXUmpaRVVEZVZzNG9CbTFjSWlGSWZYcmNmYjlES3M3UVAwOHVDanA5c1B1anA1RWxqeTFUSlA4ejJZa293ZnNZWFJhUjk1dEpTaTk0T3RFTWIyay14NkJQR0xqRmxIWWhr?oc=5",
-    "date": "29.11.2026"
+    "text": "Anthropic pauses advanced AI model release to enhance safety & security",
+    "source": "AppleInsider",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNG1GdDM5SEZ0ZXJwQ0EyTVNVcDE1T1NWTjBObDhaRnVzc3JfSVI0QWUtUkVWbEZ5RFFHUWdQQkRyUWZfLTlqYVNsdDlzNHYtYUNfeFRGeHNBNjJxbWVZUDRtc1JuTGV2dVM4a1VMbFA2V05RT3hsMkpTT2NHSC1jSkc5U2pMMkR2UWtWeDY4dkR5UFpMcDhWQ2lFS0J2VmItY0JCbW5vN18wSU8yVV94LUhR?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "Global Remote Hiring Surge: Cybersecurity Analysts Wanted to Train Frontier AI Models and Map…",
-    "source": "Howl.Link",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaNjBYZU45LVNPMkxkQzVnR2FfVUUxSFRjMjZ3MUtKZndoeGpVT3RvaXdGZ1FpdDRDTGZZ?oc=5",
-    "date": "29.11.2026"
+    "text": "Who sets the rules for AI agent identity and accountability?",
+    "source": "Biometric Update",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMXcxRjY1bE9CS3IwclNZeEV5U2w5N3ZBRW54WkxoTXFkc0ZDQS02bFRtVkowMDNMN2JXMWN6YzVEcTFxb0ZhcHRYN2pvZ2l5Mm8xMlVaYVE4NUdqX2dUWHl6d1NtdkpNWU0wdDZVZlk1Nm1vVi00dElzWVVyakQ3ZnZfNkFSaDE1RGRfZEwwTnl6WHB1TUpsZ0RmVWtKUlE?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "Enterprise Agentic AI and LLM Evaluation Surge as Engineers Build Tool-Calling Workflows and Harden…",
-    "source": "Howl.Link",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51WXZXNUpkdTFXcmxtUXhHWWNNNElSd1U3bVpmUEpaUTBUazA0eG1nb2lpc21ILXprX2JB?oc=5",
-    "date": "29.11.2026"
+    "text": "Datadog Automates Incident Response and Adds Controls for AI Agents",
+    "source": "Unite.AI",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOU9weVI2UUw1MFE4NDNIdEplM1V6aHk1b0dlOTdqQ3RIMmpjUnExU3JKTTZOQVQ0NWJXSUVHcUVzMEpKZkVKZkZvY0ljakZROC1ZZllXSVFLUFU1TEFycU9WT1dVZGJRWmQwVUVvVDZ4MTN6aHE1N3RKYjl4NWFtSkZpNFBfMHNNYXFuRGg4T3ZvTGM?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "Black Friday AI shopping agents set a spending record",
-    "source": "KarloBag.eu",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWlYwMHU5VmYzVW9vd0VhYkN4VkdjdlVnNm4yQnpzWTctVjlBdmhuMXFZNVJWV1pBM0xfN3oxNUtEelNTNmhscnBDZ01kODNQMXJtYjUwczlMOXZmSmNkV2RnU0p1NWpkcTB1Ym9uc0RfbDNSbGdMRUY2NEFqVTlJRDRDOFZ1a2VrZFpyVUh5Rjd2ZlhKaE5ScmJONEdOOXBNMDdIbWRRdklrSFRNT3F1a3NBSDQ3ZmFIUXQ2eQ?oc=5",
-    "date": "29.11.2026"
+    "text": "Agentic AI Tests Client Trust for RIAs as Schwab Urges Guardrails",
+    "source": "InvestmentNews",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUXZJbTdRUnpaaTVYQThiaENjWWZXb1E0a3hVdnl4TmRYbE9ZRWpKOGt5Yk1ESHFRQmp5d0p1Y04zZGlQTjlaWHlhYkFaZXBpRDZxT0FyazBIV0FncENqQloxdkQ3OUduRzlKenN5cW9zcUM3dXdNX015X1J0NU1TWHRURWYybU95cXVEZTdzb2Jpd3ZkRm54VjBQQWprd1c3RHFCWDVrazlnNjhIeXZ0ZzJZZTBUeGZyZmc?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
-    "source": "South China Morning Post",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3RjS3NTNklZNmJuemxqVWFyNG5GcmMtY0R6SDFtOGJFeUg1ZHZuMERMZmsxcXREV0s3UkpEamNuT3hTOEFHMWxyZXRuQkUweXRXeFJXOGhvc2RIZkwzdWtwTFRGUE5aQ3JJMkY4Y3llVnc4N052ckZRQVRzTHR2WVlzcE1JcHpWX2N5VU1EZWdPdVlmTEc0VTF2dTFjcVpxb1V5aTVXUmE4OUs0UEVPQ2ZwYnRaSFc1blHSAboBQVVfeXFMT3I4TUJjZ0JPLUFDUDF4cE81aE94ZGtUVzEyZlcwUFNMWjZtUXM2V0xWdGlZbE5aQllhbERES0xkLVp4TWZtMXFTcWdfUmNfQlBhOWtRZ0dKZGd1V2d4bVFFM2lpMHFVQWlsUXJjOFh6b1FKNmxlMlk5bURHNGRHd09fOWxSVGd6N2tISWd3TTExZlJBejNOUi1BdVM4ekNLcWFhQWhQRWpUVW10SEhzSzd3dnZoeEsyZ1B3?oc=5",
-    "date": "29.11.2026"
+    "text": "Who’s accountable when AI agents get it wrong?",
+    "source": "Caledonian Record",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOWJFLWpVMDNHWEpneHZVZVlVSG1IV3N0UVpNUU1IelB5dFhtQi1KNW4yRGFralNGVnFyblpZM2E0d0JaQVNCMFB2Q1FZTll4TEh2a24wOTM4dEt2enFZOTNoRmZqdElYakxRRXR1Ulg5Tm04Y0g0YzQwWmhwMGdtNDRIQjUzMXpRc0RCYnVJNW5YaWNjSkxfM202MUlpdFI5ems5cEJ0aUpod2g4MzRGTUl1bGtta3ZJdWtyUFZJRURCRFVpREZN?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "Elon Musk backs Demis Hassabis' idea for keeping superintelligent AI agents in line; Tesla…",
-    "source": "The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNSXBhV1ZKeUljQzVYTVVZV1VzcE53QjJNeUhUaV9pcVZQbGRvVmRkUkNXMFQtYmdaampyNXZ2ZnVJY29iT3h6clhlSWlJak5QQk5GT1pnZzRnejBSanFaRExjQjFmdWpoZHVFZE0tQmdoY3BBeWo2WWltOG9FaUdsWExjY0VHVFZqN1VpM3lBa1dQdUdTQVRBV2NmenBSZkhIZ2Y4QWllSnpzQzVzSmhxRDNtbjBDTWlJVDBGejU5OVZPOFZTVHluWjV3ekFNTjgzZnE4MXd4b3ZmZ0ljY093d2sxNzd3aUxNdjZfN3B3WDRPZHVMbFZDUERvamxEblVoLWlPNFdoUkZCQVEtSHJCaHV4ZkZyaE1wZGl5X3ZtV1I2R3lnVW1FOTZVUjBUcmVwN1hnNlZNbEJWUkZPN3JuT3AySzk1VU1kVGM5SWZJTzZRb05veVRZYXloN2FzdnFY0gHmAkFVX3lxTFB0YUhERnp5UHd2bTVVWFIyNUY2Z1ZNb0FKWVpvNnIzUEJwYXdXclZMYXN2QlVYN3lzbnhkMm51M1BwdVZzVUE3dDhLWkh3SWFTY0Z1SEhWYjd4dHdoSUpnRmZsMmNUZ0FNTnU3bzhmZElxdEtJaEFfaVZpaEhaTjBTekhLakFUZ01Ja3JJT3Y2Z0JBMGpDRWtVbU9qZ2xHZkwwd1VobkV0NU1IcVZ4VC0xRXMxa3FCN19vRGpLUFZRd1BENHZ2Yk1weGVRWXN3S05pWXdUVWZVNXNYa1pFRk91a196YV9Hb1JMX0RISU9aQ3ZBcU1Sb216QWFxRnNubWNlbC0tbW9wQzh3WUt5NUdBMExBV1lJT1lkelJYN3ZRbzV5WkRyOFd6OVBsTlZpc0V5ZWg0enRVbGJpTDhqZTljZ29wbkl4STdwQ1VfWDBfdENGY2kyaHdYdVJsZEJXVTJKbUFzYVE?oc=5",
-    "date": "29.11.2026"
+    "text": "Google Search may become the world’s first mainstream AI agent in 2027",
+    "source": "ZDNET",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JcFJJZl9vOGFMM2RPMmxkSmVISzBuQmFYOG5jd2Nob3Myb2QtRHBlWmI3N3RhdHpWRFhuMmRqQTc3OUU5ZXZVZnEwTkJ0MUxneFhjU2RHQmc5bzdwYnc2cWV5Mzl0cXh3dW5wWEtEUXIxNHMz?oc=5",
+    "date": "30.11.2026"
   },
   {
-    "text": "Can Brands Build Loyalty When AI Agents Make the Purchase Decision?",
-    "source": "MarkHub24",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbXlfcjExYmxrdU5vZkZhREFXbWp2YzNQTjBXWmVXMkVhME5tM1lOVW9wUjNpZ3BrYkU3OUlKZE83WVRzZ3N6c0M0ZGFjb2xLTF9MQ3Vmc05aZENkelFfWmk3cnp2OFJBb3oyRlFCcVZmaXVyVFhzRGh3QUZzTkVDR2hVTkJ2Yk02bHJ0b0FFZU9DZ3Q0cE5PczFYQVpkUQ?oc=5",
-    "date": "29.11.2026"
-  },
-  {
-    "text": "Anthropic: The AI Model Moat Is Here",
-    "source": "UncoverAlpha",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5",
-    "date": "29.11.2026"
-  },
-  {
-    "text": "Sofigate Bets on End-to-End AI Transformation With New Nordic Unit",
-    "source": "The Futurum Group",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVQ3dndJcGJwbGp3OGZRZFhzVWhrNWdYQUFPUGR2T1RReC0wc092NGhRSGpDaDMxdHFaTm1lWWFLbU1IdGVxLTR2ZkQ1dFJoNDhNbmNBLTBsYy1CbzhENXlqaDN5RHpoU3hYZWcyQUU5dnpfMGlFb0FsRmUwd0U1MEtVcURqLWxVQTRaVWVRdFFxaURHei1FOTVKWjZCbW5vbU1v?oc=5",
-    "date": "29.11.2026"
-  },
-  {
-    "text": "Penn State Lehigh Valley bringing new AI lab to downtown Allentown in expansion plan",
-    "source": "LehighValleyLive.com",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSHVmUFlLSy1yay0wSGNOcnBTN0xfbjNDTmU0RWJCdVQzdGhDSTlHYkNrdmttV3l6TGlMVjJmVDdTU3BaU3VjeTl3XzRjZl9OZklSX2xLaFRhMTRjangyeHRielVTODNNR3Y2aVJmaFlOMUhPZkxxOXZnVGRsTGg3T1pERXV2VW0yQTZmMlA0aUVVUW1xNXNLS1lCZ0lzOFlRa0hiZ0kwaThhZHlBNy0xeW9QMDg0bjEwN08tTjBrVlhxNmdOSWc4MVItUHJxclFOQkkxc2dQQQ?oc=5",
-    "date": "29.11.2026"
-  },
-  {
-    "text": "UAE Government Announces 17 Partners for Federal Agentic AI Platform",
-    "source": "CairoScene",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGFWQ3hybHFJUGlOSzA0RnU1RUwybjRyOWhzcjd1UkNRZ3BfRXN0S0x2N2tzYmkwODZzTnN1NTZqZWEtYy1nZzFxNUJRQzRPcEpNREFTVzJodG9Jbkt2UXg0ck0yN2RBVHlnbUpkTUdzM0hJQzZ2VlZMbDhLME45WVdXWnExbnVwSmtOdHEtb1JObG01b2lfaUlqV0laMmJkWUE?oc=5",
-    "date": "29.11.2026"
-  },
-  {
-    "text": "Albany Academy teacher turns to AI to stop cheating",
-    "source": "Times Union",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWtSQXdNRHl5TDF3TDF2YjRFLVlrMmZiNlBBUjgxdy1ZZmhJS3B5UVMyTmZQMDFCTVREWkt3MUFhYXhZUmd6VUhPb1BFbDFQdWlMeHhwUTVCTFBVRkxRZDlhYi1GNXFTdDNyd3dkOU5xZDNsT0VjX1dXa2ZScHFZb0s4OGE1TmI4c3oxN2xSazFxRXJhN1BqQld5UWRfTHVX?oc=5",
-    "date": "29.11.2026"
-  },
-  {
-    "text": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data…",
-    "source": "The Decoder",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVFpc0xnQUlYMDZ4bVpYMVkwamhTUXVJdkRiSXlEU0k4ck45ZC1fQUppb1NSQWtZZGlUOFJNaENXM29ESjlxZTZGd3FTOXRtNHA5bnBFcU5SU0ctNG1LYmxCTTJGVC0zNjRBQWtOMmVDV1FsUHdKc3lZUXBGbGZSYmYxRFJxblQtdWdaVW5IV1pxcXBfalA2MGV2aTlyWnZWN1J3Vi03MkN1ZnFK?oc=5",
-    "date": "29.11.2026"
+    "text": "Rival raises $10M for security AI agents that only charge when they succeed",
+    "source": "The Next Web",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVlpLVEhwSUFJdWxYaUY1YVFCRFJ1aVZkZENSNkxXNjByeUlQeXRZSGJ2c1FrcS1jeWptRU9jMFdjdUgwU0VRblhGRW5KVWhQMEdSZzZERllFS1VDZVd1a2wwQlZkcFlsMU1haTZ4QWVldzVFa2xDWHdCMDBidGVWTWVxNA?oc=5",
+    "date": "30.11.2026"
   }
 ]
