@@ -1,17 +1,17 @@
 [
   {
+    "name": "DR-Tulu2-4B",
+    "org": "AllenAI",
+    "desc": "4B · multimodal",
+    "date": "30.11.2026",
+    "url": "https://huggingface.co/allenai/DR-Tulu2-4B"
+  },
+  {
     "name": "Aion-1.0-Instruct-2.3B",
     "org": "Microsoft",
     "desc": "2.3B · instruct",
     "date": "18.11.2026",
     "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
-  },
-  {
-    "name": "olmicro-2.7b-base",
-    "org": "AllenAI",
-    "desc": "2.7B",
-    "date": "15.11.2026",
-    "url": "https://huggingface.co/allenai/olmicro-2.7b-base"
   },
   {
     "name": "olmicro-275m-base",
@@ -21,11 +21,11 @@
     "url": "https://huggingface.co/allenai/olmicro-275m-base"
   },
   {
-    "name": "olmicro-1.4b-base",
+    "name": "olmicro-2.7b-base",
     "org": "AllenAI",
-    "desc": "1.4B",
+    "desc": "2.7B",
     "date": "15.11.2026",
-    "url": "https://huggingface.co/allenai/olmicro-1.4b-base"
+    "url": "https://huggingface.co/allenai/olmicro-2.7b-base"
   },
   {
     "name": "Kimi-K3.1-Pro",
@@ -42,6 +42,13 @@
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
   },
   {
+    "name": "granite-switch-4.1-8b",
+    "org": "IBM",
+    "desc": "8B",
+    "date": "14.10.2026",
+    "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b"
+  },
+  {
     "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
     "org": "NVIDIA",
     "desc": "4B",
@@ -56,11 +63,11 @@
     "url": "https://huggingface.co/amazon/ALoDLM-1.7B"
   },
   {
-    "name": "UserLM-2.0",
-    "org": "Microsoft",
-    "desc": "8B",
-    "date": "01.10.2026",
-    "url": "https://huggingface.co/microsoft/UserLM-2.0"
+    "name": "cellgemma-e4b",
+    "org": "Google",
+    "desc": "4B",
+    "date": "27.09.2026",
+    "url": "https://huggingface.co/google/cellgemma-e4b"
   },
   {
     "name": "Nemotron-Labs-Image-30B-A3B",
@@ -98,17 +105,10 @@
     "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
   },
   {
-    "name": "GLM-5.2",
-    "org": "Zhipu",
-    "desc": "Open language model",
-    "date": "16.06.2026",
-    "url": "https://huggingface.co/zai-org/GLM-5.2"
-  },
-  {
-    "name": "North-Mini-Code-1.0",
-    "org": "Cohere",
-    "desc": "coding",
-    "date": "05.06.2026",
-    "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0"
+    "name": "granite-4.2-8b",
+    "org": "IBM",
+    "desc": "8B",
+    "date": "07.08.2026",
+    "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
   }
 ]
