@@ -49,13 +49,6 @@
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
   },
   {
-    "name": "ALoDLM-1.7B",
-    "org": "Amazon",
-    "desc": "1.7B",
-    "date": "02.10.2026",
-    "url": "https://huggingface.co/amazon/ALoDLM-1.7B"
-  },
-  {
     "name": "cellgemma-e4b",
     "org": "Google",
     "desc": "4B",
@@ -110,5 +103,12 @@
     "desc": "Open language model",
     "date": "16.06.2026",
     "url": "https://huggingface.co/zai-org/GLM-5.2"
+  },
+  {
+    "name": "DeepSeek-V4-Flash",
+    "org": "DeepSeek",
+    "desc": "Open language model",
+    "date": "22.04.2026",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
   }
 ]
