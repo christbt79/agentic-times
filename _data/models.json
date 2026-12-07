@@ -14,6 +14,13 @@
     "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
   },
   {
+    "name": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "org": "NVIDIA",
+    "desc": "2B",
+    "date": "18.11.2026",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+  },
+  {
     "name": "olmicro-275m-base",
     "org": "AllenAI",
     "desc": "100B",
@@ -40,6 +47,13 @@
     "desc": "multimodal",
     "date": "17.10.2026",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+    "name": "granite-switch-4.1-8b",
+    "org": "IBM",
+    "desc": "8B",
+    "date": "14.10.2026",
+    "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b"
   },
   {
     "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
@@ -70,13 +84,6 @@
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
   },
   {
-    "name": "Nemotron-3.5-Parse",
-    "org": "NVIDIA",
-    "desc": "multimodal",
-    "date": "03.09.2026",
-    "url": "https://huggingface.co/nvidia/Nemotron-3.5-Parse"
-  },
-  {
     "name": "GLM-5.3",
     "org": "Zhipu",
     "desc": "Open language model",
@@ -89,13 +96,6 @@
     "desc": "8B",
     "date": "07.08.2026",
     "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
-  },
-  {
-    "name": "granite-4.2-30b",
-    "org": "IBM",
-    "desc": "30B",
-    "date": "07.08.2026",
-    "url": "https://huggingface.co/ibm-granite/granite-4.2-30b"
   },
   {
     "name": "GLM-5.2",
