@@ -28,18 +28,18 @@
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
   },
   {
-    "name": "olmicro-275m-base",
-    "org": "AllenAI",
-    "desc": "100B",
-    "date": "15.11.2026",
-    "url": "https://huggingface.co/allenai/olmicro-275m-base"
-  },
-  {
     "name": "olmicro-2.7b-base",
     "org": "AllenAI",
     "desc": "2.7B",
     "date": "15.11.2026",
     "url": "https://huggingface.co/allenai/olmicro-2.7b-base"
+  },
+  {
+    "name": "olmicro-275m-base",
+    "org": "AllenAI",
+    "desc": "100B",
+    "date": "15.11.2026",
+    "url": "https://huggingface.co/allenai/olmicro-275m-base"
   },
   {
     "name": "Kimi-K3.1-Pro",
