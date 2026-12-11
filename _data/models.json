@@ -56,6 +56,13 @@
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
   },
   {
+    "name": "granite-switch-4.1-30b",
+    "org": "IBM",
+    "desc": "30B",
+    "date": "14.10.2026",
+    "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b"
+  },
+  {
     "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
     "org": "NVIDIA",
     "desc": "4B",
@@ -75,13 +82,6 @@
     "desc": "4B",
     "date": "27.09.2026",
     "url": "https://huggingface.co/google/cellgemma-e4b"
-  },
-  {
-    "name": "Nemotron-Labs-Image-30B-A3B",
-    "org": "NVIDIA",
-    "desc": "30B · MoE",
-    "date": "24.09.2026",
-    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
   },
   {
     "name": "DeepSeek-V4.1-Flash",
