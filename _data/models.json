@@ -1,5 +1,12 @@
 [
   {
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "org": "DeepSeek",
+    "desc": "multimodal",
+    "date": "12.12.2026",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
     "name": "Sage-Evolve-35B",
     "org": "InternLM",
     "desc": "35B · MoE · multimodal",
@@ -35,11 +42,11 @@
     "url": "https://huggingface.co/allenai/olmicro-275m-base"
   },
   {
-    "name": "olmicro-2.7b-base",
-    "org": "AllenAI",
-    "desc": "2.7B",
-    "date": "15.11.2026",
-    "url": "https://huggingface.co/allenai/olmicro-2.7b-base"
+    "name": "Qwen3.8-27B-SoloSpec",
+    "org": "NVIDIA",
+    "desc": "27B",
+    "date": "09.11.2026",
+    "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec"
   },
   {
     "name": "Kimi-K3.1-Pro",
@@ -54,13 +61,6 @@
     "desc": "multimodal",
     "date": "17.10.2026",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-  },
-  {
-    "name": "granite-switch-4.1-30b",
-    "org": "IBM",
-    "desc": "30B",
-    "date": "14.10.2026",
-    "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b"
   },
   {
     "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
