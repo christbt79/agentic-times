@@ -35,13 +35,6 @@
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
   },
   {
-    "name": "olmicro-275m-base",
-    "org": "AllenAI",
-    "desc": "100B",
-    "date": "15.11.2026",
-    "url": "https://huggingface.co/allenai/olmicro-275m-base"
-  },
-  {
     "name": "Qwen3.8-27B-SoloSpec",
     "org": "NVIDIA",
     "desc": "27B",
@@ -61,20 +54,6 @@
     "desc": "multimodal",
     "date": "17.10.2026",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-  },
-  {
-    "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-    "org": "NVIDIA",
-    "desc": "4B",
-    "date": "05.10.2026",
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
-  },
-  {
-    "name": "ALoDLM-8B",
-    "org": "Amazon",
-    "desc": "8B",
-    "date": "02.10.2026",
-    "url": "https://huggingface.co/amazon/ALoDLM-8B"
   },
   {
     "name": "cellgemma-e4b",
@@ -105,10 +84,31 @@
     "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0"
   },
   {
+    "name": "granite-4.2-8b",
+    "org": "IBM",
+    "desc": "8B",
+    "date": "07.08.2026",
+    "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
+  },
+  {
     "name": "GLM-5.2",
     "org": "Zhipu",
     "desc": "Open language model",
     "date": "16.06.2026",
     "url": "https://huggingface.co/zai-org/GLM-5.2"
+  },
+  {
+    "name": "North-Mini-Code-1.0",
+    "org": "Cohere",
+    "desc": "coding",
+    "date": "05.06.2026",
+    "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0"
+  },
+  {
+    "name": "Falcon-OCR",
+    "org": "TII",
+    "desc": "Open language model",
+    "date": "22.02.2026",
+    "url": "https://huggingface.co/tiiuae/Falcon-OCR"
   }
 ]
