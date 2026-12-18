@@ -35,13 +35,6 @@
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
   },
   {
-    "name": "olmicro-2.7b-base",
-    "org": "AllenAI",
-    "desc": "2.7B",
-    "date": "15.11.2026",
-    "url": "https://huggingface.co/allenai/olmicro-2.7b-base"
-  },
-  {
     "name": "Qwen3.8-27B-SoloSpec",
     "org": "NVIDIA",
     "desc": "27B",
@@ -61,6 +54,13 @@
     "desc": "multimodal",
     "date": "17.10.2026",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+    "name": "granite-switch-4.1-30b",
+    "org": "IBM",
+    "desc": "30B",
+    "date": "14.10.2026",
+    "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b"
   },
   {
     "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
