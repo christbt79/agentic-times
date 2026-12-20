@@ -98,17 +98,17 @@
     "url": "https://huggingface.co/zai-org/GLM-5.3"
   },
   {
-    "name": "North-Small-Translate-1.0",
-    "org": "Cohere",
-    "desc": "Open language model",
-    "date": "14.08.2026",
-    "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0"
-  },
-  {
     "name": "granite-4.2-8b",
     "org": "IBM",
     "desc": "8B",
     "date": "07.08.2026",
     "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
+  },
+  {
+    "name": "GLM-5.2",
+    "org": "Zhipu",
+    "desc": "Open language model",
+    "date": "16.06.2026",
+    "url": "https://huggingface.co/zai-org/GLM-5.2"
   }
 ]
