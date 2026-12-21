@@ -42,11 +42,18 @@
     "url": "https://huggingface.co/allenai/DR-Tulu2-4B"
   },
   {
-    "name": "Qwen3.8-27B-SoloSpec",
+    "name": "Aion-1.0-Instruct-2.3B",
+    "org": "Microsoft",
+    "desc": "2.3B · instruct",
+    "date": "18.11.2026",
+    "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
+  },
+  {
+    "name": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
     "org": "NVIDIA",
-    "desc": "27B",
-    "date": "09.11.2026",
-    "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec"
+    "desc": "2B",
+    "date": "18.11.2026",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
   },
   {
     "name": "Kimi-K3.1-Pro",
@@ -103,12 +110,5 @@
     "desc": "8B",
     "date": "07.08.2026",
     "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
-  },
-  {
-    "name": "GLM-5.2",
-    "org": "Zhipu",
-    "desc": "Open language model",
-    "date": "16.06.2026",
-    "url": "https://huggingface.co/zai-org/GLM-5.2"
   }
 ]
