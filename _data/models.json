@@ -49,11 +49,11 @@
     "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
   },
   {
-    "name": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "name": "Qwen3.8-27B-SoloSpec",
     "org": "NVIDIA",
-    "desc": "2B",
-    "date": "18.11.2026",
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+    "desc": "27B",
+    "date": "09.11.2026",
+    "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec"
   },
   {
     "name": "Kimi-K3.1-Pro",
