@@ -1,5 +1,12 @@
 [
   {
+    "name": "Sage-NCP-Preview-9B-Base",
+    "org": "InternLM",
+    "desc": "9B",
+    "date": "22.12.2026",
+    "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base"
+  },
+  {
     "name": "Nemotron-Labs-Cascade-3-30B-A3B",
     "org": "NVIDIA",
     "desc": "30B · MoE",
@@ -35,6 +42,13 @@
     "url": "https://huggingface.co/internlm/Sage-Evolve-35B"
   },
   {
+    "name": "GLM-5.4",
+    "org": "Zhipu",
+    "desc": "Open language model",
+    "date": "01.12.2026",
+    "url": "https://huggingface.co/zai-org/GLM-5.4"
+  },
+  {
     "name": "DR-Tulu2-4B",
     "org": "AllenAI",
     "desc": "4B · multimodal",
@@ -42,11 +56,11 @@
     "url": "https://huggingface.co/allenai/DR-Tulu2-4B"
   },
   {
-    "name": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "name": "Qwen3.8-27B-SoloSpec",
     "org": "NVIDIA",
-    "desc": "2B",
-    "date": "18.11.2026",
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+    "desc": "27B",
+    "date": "09.11.2026",
+    "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec"
   },
   {
     "name": "Kimi-K3.1-Pro",
@@ -68,13 +82,6 @@
     "desc": "4B",
     "date": "05.10.2026",
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
-  },
-  {
-    "name": "ALoDLM-8B",
-    "org": "Amazon",
-    "desc": "8B",
-    "date": "02.10.2026",
-    "url": "https://huggingface.co/amazon/ALoDLM-8B"
   },
   {
     "name": "cellgemma-e4b",
@@ -103,12 +110,5 @@
     "desc": "8B",
     "date": "07.08.2026",
     "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
-  },
-  {
-    "name": "North-Mini-Code-1.0",
-    "org": "Cohere",
-    "desc": "coding",
-    "date": "05.06.2026",
-    "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0"
   }
 ]
