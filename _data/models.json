@@ -1,5 +1,12 @@
 [
   {
+    "name": "Sage-NCP-Preview-9B-Agent",
+    "org": "InternLM",
+    "desc": "9B",
+    "date": "23.12.2026",
+    "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent"
+  },
+  {
     "name": "Sage-NCP-Preview-9B-Base",
     "org": "InternLM",
     "desc": "9B",
@@ -19,13 +26,6 @@
     "desc": "72B",
     "date": "15.12.2026",
     "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base"
-  },
-  {
-    "name": "granite-switch-4.2-preview",
-    "org": "IBM",
-    "desc": "Open language model",
-    "date": "14.12.2026",
-    "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview"
   },
   {
     "name": "DeepSeek-V4.1-Flash-1214",
@@ -49,18 +49,18 @@
     "url": "https://huggingface.co/zai-org/GLM-5.4"
   },
   {
-    "name": "DR-Tulu2-4B",
-    "org": "AllenAI",
-    "desc": "4B · multimodal",
-    "date": "30.11.2026",
-    "url": "https://huggingface.co/allenai/DR-Tulu2-4B"
+    "name": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "org": "NVIDIA",
+    "desc": "2B",
+    "date": "18.11.2026",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
   },
   {
-    "name": "Qwen3.8-27B-SoloSpec",
-    "org": "NVIDIA",
-    "desc": "27B",
-    "date": "09.11.2026",
-    "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec"
+    "name": "olmicro-1.4b-base",
+    "org": "AllenAI",
+    "desc": "1.4B",
+    "date": "15.11.2026",
+    "url": "https://huggingface.co/allenai/olmicro-1.4b-base"
   },
   {
     "name": "Kimi-K3.1-Pro",
@@ -105,10 +105,10 @@
     "url": "https://huggingface.co/zai-org/GLM-5.3"
   },
   {
-    "name": "granite-4.2-8b",
+    "name": "granite-4.2-3b",
     "org": "IBM",
-    "desc": "8B",
+    "desc": "3B",
     "date": "07.08.2026",
-    "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
+    "url": "https://huggingface.co/ibm-granite/granite-4.2-3b"
   }
 ]
