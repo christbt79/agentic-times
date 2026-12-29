@@ -7,6 +7,13 @@
     "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent"
   },
   {
+    "name": "Sage-NCP-Preview-9B-Instruct",
+    "org": "InternLM",
+    "desc": "9B · instruct",
+    "date": "23.12.2026",
+    "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct"
+  },
+  {
     "name": "Sage-NCP-Preview-9B-Base",
     "org": "InternLM",
     "desc": "9B",
@@ -21,25 +28,11 @@
     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
-    "name": "Olmo-Research-Preview-72B-A4B-Base",
-    "org": "AllenAI",
-    "desc": "72B",
-    "date": "15.12.2026",
-    "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base"
-  },
-  {
     "name": "DeepSeek-V4.1-Flash-1214",
     "org": "DeepSeek",
     "desc": "multimodal",
     "date": "12.12.2026",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-  },
-  {
-    "name": "Sage-Evolve-35B",
-    "org": "InternLM",
-    "desc": "35B · MoE · multimodal",
-    "date": "03.12.2026",
-    "url": "https://huggingface.co/internlm/Sage-Evolve-35B"
   },
   {
     "name": "GLM-5.4",
@@ -54,6 +47,13 @@
     "desc": "multimodal",
     "date": "02.11.2026",
     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+  },
+  {
+    "name": "DeepSeek-V4.1-Flash-1017",
+    "org": "DeepSeek",
+    "desc": "multimodal",
+    "date": "17.10.2026",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
   },
   {
     "name": "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
@@ -84,6 +84,13 @@
     "url": "https://huggingface.co/nvidia/Nemotron-3.5-Parse"
   },
   {
+    "name": "tiny-aya-en-thinker",
+    "org": "Cohere",
+    "desc": "reasoning",
+    "date": "02.09.2026",
+    "url": "https://huggingface.co/CohereLabs/tiny-aya-en-thinker"
+  },
+  {
     "name": "GLM-5.3",
     "org": "Zhipu",
     "desc": "Open language model",
@@ -103,12 +110,5 @@
     "desc": "8B",
     "date": "07.08.2026",
     "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
-  },
-  {
-    "name": "DeepSeek-V4-Flash",
-    "org": "DeepSeek",
-    "desc": "Open language model",
-    "date": "22.04.2026",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
   }
 ]
