@@ -63,13 +63,6 @@
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
   },
   {
-    "name": "cellgemma-e4b",
-    "org": "Google",
-    "desc": "4B",
-    "date": "27.09.2026",
-    "url": "https://huggingface.co/google/cellgemma-e4b"
-  },
-  {
     "name": "DeepSeek-V4.1-Flash",
     "org": "DeepSeek",
     "desc": "multimodal",
@@ -98,17 +91,24 @@
     "url": "https://huggingface.co/zai-org/GLM-5.3"
   },
   {
-    "name": "granite-4.2-3b",
+    "name": "granite-4.1-30b-base",
     "org": "IBM",
-    "desc": "3B",
-    "date": "07.08.2026",
-    "url": "https://huggingface.co/ibm-granite/granite-4.2-3b"
+    "desc": "30B",
+    "date": "06.04.2026",
+    "url": "https://huggingface.co/ibm-granite/granite-4.1-30b-base"
   },
   {
-    "name": "granite-4.2-8b",
-    "org": "IBM",
-    "desc": "8B",
-    "date": "07.08.2026",
-    "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
+    "name": "GLM-5.1",
+    "org": "Zhipu",
+    "desc": "Open language model",
+    "date": "03.04.2026",
+    "url": "https://huggingface.co/zai-org/GLM-5.1"
+  },
+  {
+    "name": "GKA-primed-HQwen3-8B-Reasoner",
+    "org": "Amazon",
+    "desc": "8B · reasoning",
+    "date": "31.03.2026",
+    "url": "https://huggingface.co/amazon/GKA-primed-HQwen3-8B-Reasoner"
   }
 ]
