@@ -37,9 +37,16 @@
   {
     "name": "GLM-5.4",
     "org": "Zhipu",
-    "desc": "Open language model",
+    "desc": "multimodal",
     "date": "01.12.2026",
     "url": "https://huggingface.co/zai-org/GLM-5.4"
+  },
+  {
+    "name": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "org": "NVIDIA",
+    "desc": "2B",
+    "date": "18.11.2026",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
   },
   {
     "name": "Kimi-K3.1-Pro",
@@ -70,20 +77,6 @@
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
   },
   {
-    "name": "Nemotron-3.5-Parse",
-    "org": "NVIDIA",
-    "desc": "multimodal",
-    "date": "03.09.2026",
-    "url": "https://huggingface.co/nvidia/Nemotron-3.5-Parse"
-  },
-  {
-    "name": "tiny-aya-en-thinker",
-    "org": "Cohere",
-    "desc": "reasoning",
-    "date": "02.09.2026",
-    "url": "https://huggingface.co/CohereLabs/tiny-aya-en-thinker"
-  },
-  {
     "name": "GLM-5.3",
     "org": "Zhipu",
     "desc": "Open language model",
@@ -91,18 +84,18 @@
     "url": "https://huggingface.co/zai-org/GLM-5.3"
   },
   {
-    "name": "granite-4.1-30b-base",
-    "org": "IBM",
-    "desc": "30B",
-    "date": "06.04.2026",
-    "url": "https://huggingface.co/ibm-granite/granite-4.1-30b-base"
+    "name": "North-Small-Translate-1.0",
+    "org": "Cohere",
+    "desc": "Open language model",
+    "date": "14.08.2026",
+    "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0"
   },
   {
-    "name": "GLM-5.1",
-    "org": "Zhipu",
-    "desc": "Open language model",
-    "date": "03.04.2026",
-    "url": "https://huggingface.co/zai-org/GLM-5.1"
+    "name": "granite-4.2-3b",
+    "org": "IBM",
+    "desc": "3B",
+    "date": "07.08.2026",
+    "url": "https://huggingface.co/ibm-granite/granite-4.2-3b"
   },
   {
     "name": "GKA-primed-HQwen3-8B-Reasoner",
@@ -110,5 +103,12 @@
     "desc": "8B · reasoning",
     "date": "31.03.2026",
     "url": "https://huggingface.co/amazon/GKA-primed-HQwen3-8B-Reasoner"
+  },
+  {
+    "name": "GLM-4.7-Flash",
+    "org": "Zhipu",
+    "desc": "Open language model",
+    "date": "19.01.2026",
+    "url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
   }
 ]
