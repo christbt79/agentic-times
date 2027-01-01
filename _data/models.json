@@ -49,6 +49,13 @@
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
   },
   {
+    "name": "olmicro-2.7b-base",
+    "org": "AllenAI",
+    "desc": "2.7B",
+    "date": "15.11.2026",
+    "url": "https://huggingface.co/allenai/olmicro-2.7b-base"
+  },
+  {
     "name": "Kimi-K3.1-Pro",
     "org": "Moonshot",
     "desc": "multimodal",
@@ -84,13 +91,6 @@
     "url": "https://huggingface.co/zai-org/GLM-5.3"
   },
   {
-    "name": "North-Small-Translate-1.0",
-    "org": "Cohere",
-    "desc": "Open language model",
-    "date": "14.08.2026",
-    "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0"
-  },
-  {
     "name": "granite-4.2-3b",
     "org": "IBM",
     "desc": "3B",
@@ -98,17 +98,17 @@
     "url": "https://huggingface.co/ibm-granite/granite-4.2-3b"
   },
   {
+    "name": "granite-4.2-8b",
+    "org": "IBM",
+    "desc": "8B",
+    "date": "07.08.2026",
+    "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
+  },
+  {
     "name": "GKA-primed-HQwen3-8B-Reasoner",
     "org": "Amazon",
     "desc": "8B · reasoning",
     "date": "31.03.2026",
     "url": "https://huggingface.co/amazon/GKA-primed-HQwen3-8B-Reasoner"
-  },
-  {
-    "name": "GLM-4.7-Flash",
-    "org": "Zhipu",
-    "desc": "Open language model",
-    "date": "19.01.2026",
-    "url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
   }
 ]
