@@ -14,11 +14,11 @@
     "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct"
   },
   {
-    "name": "Sage-NCP-Preview-9B-Base",
+    "name": "Sage-NCP-Preview-9B-Blender",
     "org": "InternLM",
     "desc": "9B",
-    "date": "22.12.2026",
-    "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base"
+    "date": "23.12.2026",
+    "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender"
   },
   {
     "name": "Nemotron-Labs-Cascade-3-30B-A3B",
@@ -105,10 +105,10 @@
     "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
   },
   {
-    "name": "GKA-primed-HQwen3-8B-Reasoner",
-    "org": "Amazon",
-    "desc": "8B · reasoning",
-    "date": "31.03.2026",
-    "url": "https://huggingface.co/amazon/GKA-primed-HQwen3-8B-Reasoner"
+    "name": "GLM-4.7-Flash",
+    "org": "Zhipu",
+    "desc": "Open language model",
+    "date": "19.01.2026",
+    "url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
   }
 ]
